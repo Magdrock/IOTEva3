@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Home IoT</string>
+    <string name="app_name_splash">Smart Home IoT</string>
+    <string name="logo_desc">Logo de la aplicación Smart Home IoT</string>
+
+    <!-- Para Dashboard -->
+    <string name="welcome_message">Bienvenido: %1$s</string>
+    <string name="control_central_iot">Control Central IoT</string>
+    <string name="luz_principal">Luz Principal</string>
+    <string name="estado_apagada">Estado: APAGADA</string>
+    <string name="estado_encendida">Estado: ENCENDIDA</string>
+    <string name="encender_luz">ENCENDER LUZ</string>
+    <string name="apagar_luz">APAGAR LUZ</string>
+    <string name="sensor_temperatura">Sensor de Temperatura</string>
+    <string name="temperatura_actual">Temperatura: %1$d°C</string>
+    <string name="ajustar_temperatura">AJUSTAR TEMPERATURA</string>
+    <string name="estado_conexion">Estado de Conexión</string>
+    <string name="conexion_info">Conectado a Red IoT\nDispositivos sincronizados: 2</string>
+    <string name="cerrar_sesion">Cerrar Sesión IoT</string>
+</resources>
