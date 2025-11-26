@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
-    package="com.example.evaluacion2bc">
+    package="com.example.evaluacion2dc">
 
-    <!-- Permisos para WiFi y Internet -->
     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
     <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
@@ -16,7 +15,6 @@
         android:theme="@style/Theme.AppCompat.Light.DarkActionBar"
         tools:targetApi="31">
 
-        <!-- Splash como actividad PRINCIPAL -->
         <activity
             android:name=".SplashActivity"
             android:exported="true">
@@ -26,26 +24,13 @@
             </intent-filter>
         </activity>
 
-        <!-- Login Activity -->
-        <activity
-            android:name=".LoginActivity"
-            android:exported="false" />
-
-        <!-- Dashboard IoT Activity -->
-        <activity
-            android:name=".DashboardActivity"
-            android:exported="false" />
-
-        <!-- Register Account Activity -->
-        <activity
-            android:name=".RegisterAccountActivity"
-            android:exported="false" />
-
-        <!-- Recover Password Activity -->
-        <activity
-            android:name=".RecoverPasswordActivity"
-            android:exported="false" />
+        <activity android:name=".LoginActivity" android:exported="false" />
+        <activity android:name=".HomeActivity" android:exported="false" />
+        <activity android:name=".NewsDetailActivity" android:exported="false" />
+        <activity android:name=".AddNewsActivity" android:exported="false" />
+        <activity android:name=".DashboardActivity" android:exported="false" />
+        <activity android:name=".RegisterAccountActivity" android:exported="false" />
+        <activity android:name=".RecoverPasswordActivity" android:exported="false" />
 
     </application>
-
 </manifest>

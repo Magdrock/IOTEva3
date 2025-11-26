@@ -4,6 +4,9 @@
     <string name="app_name_splash">Smart Home IoT</string>
     <string name="logo_desc">Logo de la aplicación Smart Home IoT</string>
 
+    <!-- Para Firebase Google Sign-In -->
+    <string name="default_web_client_id">993968054006-ntuan05p0m61k5kst76le29312ko26l8.apps.googleusercontent.com</string>
+
     <!-- Para Dashboard -->
     <string name="welcome_message">Bienvenido: %1$s</string>
     <string name="control_central_iot">Control Central IoT</string>

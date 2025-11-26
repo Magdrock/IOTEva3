@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "993968054006",
+    "project_id": "appeva3-iot",
+    "storage_bucket": "appeva3-iot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:993968054006:android:997d6cc3d7ac66e68956d7",
+        "android_client_info": {
+          "package_name": "com.example.evaluacion2dc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfaKqCVXeY0K63d4AcTG9upepb5vtbFt0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

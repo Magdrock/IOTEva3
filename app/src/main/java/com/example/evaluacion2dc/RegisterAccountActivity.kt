@@ -5,9 +5,11 @@ import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
+import android.widget.TextView
 import android.widget.Toast
 import androidx.appcompat.app.AlertDialog
-import com.example.evaluacion2dc.R
+import com.google.firebase.auth.ktx.auth
+import com.google.firebase.ktx.Firebase
 
 class RegisterAccountActivity : AppCompatActivity() {
 
@@ -33,23 +35,44 @@ class RegisterAccountActivity : AppCompatActivity() {
         val password = etPassword.text.toString().trim()
 
         if (email.isEmpty() || password.isEmpty()) {
-            Toast.makeText(this, "Por favor completa todos los campos", Toast.LENGTH_SHORT).show()
+            showErrorDialog("Por favor completa todos los campos")
             return
         }
 
         if (password.length < 6) {
-            Toast.makeText(this, "La contraseña debe tener al menos 6 caracteres", Toast.LENGTH_SHORT).show()
+            showErrorDialog("La contraseña debe tener al menos 6 caracteres")
             return
         }
 
+        // Crear usuario en Firebase Auth
+        Firebase.auth.createUserWithEmailAndPassword(email, password)
+            .addOnCompleteListener(this) { task ->
+                if (task.isSuccessful) {
+                    showSuccessDialog(email)
+                } else {
+                    showErrorDialog("Error al crear cuenta: ${task.exception?.message}")
+                }
+            }
+    }
+
+    private fun showSuccessDialog(email: String) {
         AlertDialog.Builder(this)
             .setTitle("✅ Cuenta IoT Creada")
-            .setMessage("Registro exitoso\nUsuario: $email\nTu cuenta IoT ha sido creada")
+            .setMessage("Registro exitoso\nUsuario: $email\nTu cuenta IoT ha sido creada en Firebase")
             .setPositiveButton("Continuar al Login") { dialog, which ->
                 val intent = Intent(this, LoginActivity::class.java)
                 startActivity(intent)
                 finish()
             }
+            .setCancelable(false)
+            .show()
+    }
+
+    private fun showErrorDialog(message: String) {
+        AlertDialog.Builder(this)
+            .setTitle("❌ Error")
+            .setMessage(message)
+            .setPositiveButton("Aceptar", null)
             .show()
     }
 }
